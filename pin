@@ -1,0 +1,17 @@
+local rs = game:GetService("ReplicatedStorage").ClothShopRemote
+
+-- Reset first
+rs:FireServer("Reset Data")
+task.wait(0.02)
+
+-- Buy & Wear Pink Fit
+rs:FireServer("Buy", "Hats", "PinkCleezy")
+rs:FireServer("Wear", "Hats", "PinkCleezy")
+rs:FireServer("Buy", "Shirts", "Pink Y2K")
+rs:FireServer("Wear", "Shirts", "Pink Y2K")
+rs:FireServer("Buy", "Pants", "Pink Bapesta Jeans")
+rs:FireServer("Wear", "Pants", "Pink Bapesta Jeans")
+rs:FireServer("Buy", "Shiestys", "PinkShiesty")
+rs:FireServer("Wear", "Shiestys", "PinkShiesty")
+rs:FireServer("Buy", "Glasses", "PinkShades")
+rs:FireServer("Wear", "Glasses", "PinkShades")
